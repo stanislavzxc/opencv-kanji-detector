@@ -17,7 +17,7 @@ contours, _ = cv2.findContours(
     cv2.RETR_EXTERNAL,
     cv2.CHAIN_APPROX_SIMPLE
 )
-print("обьектов", len(contours))
+print("odjects", len(contours))
 
 result = img.copy()
 for obj in contours:
